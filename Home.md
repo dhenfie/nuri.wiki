@@ -1,1 +1,1 @@
-# Panduan Nuri PHP Template System
+# Install
